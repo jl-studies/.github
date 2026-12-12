@@ -29,7 +29,11 @@ Jr. Penetration Tester (PT1) - [Certificate](https://assets.tryhackme.com/certif
 - [PG4200 - Algorithms and Data Structures](https://github.com/jl-studies/hk-PG4200-Algorithms_and_Data_Structures) - Grade: A
 - [PG3401 - Programming in C for Linux](https://github.com/jl-studies/hk-PG3401-Programming_in-C_for_Linux) - Grade: B
 - [BU5300 - IT Project Management](https://github.com/jl-studies/hk-BU5300-IT_Project_Management) - Grade: B
-- [GRC1100 - Governance, Risk and Compliance]()
+- [GRC1100 - Governance, Risk and Compliance](https://github.com/jl-studies/hk-GRC1100-Governance-_Risk_and_Compliance) - Grade: A
+- [IOS3100 - IoT/OT]() - COMING - Grade: UNKNOWN
+- [PRO203 Smidig prosjekt//PGR307 Agile Project]() - COMING - Grade: UNKNOWN
+
+- Bachelor's Thesis - Fagforbundet
 
 
 2025:
