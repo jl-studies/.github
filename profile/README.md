@@ -16,7 +16,7 @@ Not all group exams are listed here. I have chosen to only upload a group exam i
 
 # Certification
 
-Jr. Penetration Tester (PT1) - [Certificate](https://assets.tryhackme.com/certification-certificate/6acc984a8ece3e4c645b2cf9.pdf)
+Jr. Penetration Tester (PT1) - [Certificate](https://assets.tryhackme.com/certification-certificate/6acc984a8ece3e4c645b2cf9.pdf) - October 2026
 
 
 ## Education
