@@ -4,8 +4,6 @@ This is a collection of exams and study projects I have worked on.
 
 Not all group exams are listed here. I have chosen to only upload a group exam if I have received approval from every group member. If I am unable to obtain everyone's consent, I do not upload the exam. This is done out of respect for other group members.
 
-Please note that all exams available should be uploaded as of 16/07/2026.
-
 
 ## Socials
 
@@ -15,6 +13,10 @@ Please note that all exams available should be uploaded as of 16/07/2026.
 
 [TryHackMe](https://tryhackme.com/p/Joohhnn)
 
+
+# Certification
+
+Jr. Penetration Tester (PT1) - [Certificate](https://assets.tryhackme.com/certification-certificate/6acc984a8ece3e4c645b2cf9.pdf)
 
 
 ## Education
@@ -27,6 +29,7 @@ Please note that all exams available should be uploaded as of 16/07/2026.
 - [PG4200 - Algorithms and Data Structures](https://github.com/jl-studies/hk-PG4200-Algorithms_and_Data_Structures) - Grade: A
 - [PG3401 - Programming in C for Linux](https://github.com/jl-studies/hk-PG3401-Programming_in-C_for_Linux) - Grade: B
 - [BU5300 - IT Project Management](https://github.com/jl-studies/hk-BU5300-IT_Project_Management) - Grade: B
+- [GRC1100 - Governance, Risk and Compliance]()
 
 
 2025:
